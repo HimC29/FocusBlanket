@@ -8,9 +8,9 @@ A small white-noise app for focus — looping ambient sound with simple play/pau
 
 ## Download (Android)
 
-No public build yet — there's no release to install from. To try it on Android today, build the `preview` APK yourself with the [EAS steps](#building-with-eas) below.
+Grab the latest `v1.0.0` APK from GitHub Releases, open it on your phone, and tap **Install**. If Android blocks it, allow installs from your browser or Files app in Settings, then try again.
 
-Until then, Expo Go with the app open is the way to listen — background/lock-screen playback needs an EAS-built binary (see Features). No internet connection is needed either way: the white-noise loop is bundled with the app.
+This is a sideloaded preview build, not a Play Store release — yet. No internet connection is needed for playback: the white-noise loop is bundled with the app, and background/lock-screen playback works in this built binary. The iOS build is still in progress.
 
 ## Features
 
@@ -30,6 +30,7 @@ Possible later additions: a sleep timer.
 - **Language:** JavaScript (`.js` / `.jsx`), no TypeScript
 - **Audio:** `expo-audio` (`useAudioPlayer`, native `player.loop`, `useAudioPlayerStatus`) with the bundled `assets/audio/white-noise.wav`
 - **Theming:** centralized light/dark palettes in `constants/theme.js`, applied via `useTheme`
+- **System UI:** `expo-system-ui` plugin applies `userInterfaceStyle: "automatic"` from `app.json`, so system bars follow light/dark mode
 
 | Folder           | What's in it                                           |
 | ---------------- | ------------------------------------------------------ |
@@ -72,6 +73,7 @@ First release of FocusBlanket.
 - Single-screen looping white-noise playback with a play/pause pill control
 - Background/lock-screen playback in EAS builds (`expo-audio` plugin in `app.json`)
 - Breathing halo animation while playing (disabled under Reduce Motion)
+- Custom crescent-and-orb app icon, Android adaptive foreground/monochrome icons, and splash assets
 - Light/dark mode following the system setting, with a native splash screen
 
 ## License
