@@ -54,16 +54,10 @@ Checks: `npm run lint` and `npx expo-doctor`.
 
 ## Building with EAS
 
-Link the project to your Expo account first (this creates the `projectId` in `app.json` — one is intentionally not committed yet):
+The project is linked to the Expo account `@himc29/FocusBlanket` (`projectId` in `app.json`). To build the installable Android APK yourself:
 
 ```bash
 npx eas-cli@latest login
-npx eas-cli@latest init
-```
-
-Then:
-
-```bash
 npx eas-cli@latest build --platform android --profile preview
 ```
 
