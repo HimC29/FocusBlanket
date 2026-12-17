@@ -8,7 +8,7 @@ A small white-noise app for focus — looping ambient sound with simple play/pau
 
 ## Download (Android)
 
-Grab the latest `v1.0.0` APK from GitHub Releases, open it on your phone, and tap **Install**. If Android blocks it, allow installs from your browser or Files app in Settings, then try again.
+Grab the latest APK from [GitHub Releases](https://github.com/HimC29/FocusBlanket/releases), open it on your phone, and tap **Install**. If Android blocks it, allow installs from your browser or Files app in Settings, then try again.
 
 This is a sideloaded preview build, not a Play Store release — yet. No internet connection is needed for playback: the white-noise loop is bundled with the app, and background/lock-screen playback works in this built binary. The iOS build is still in progress.
 
